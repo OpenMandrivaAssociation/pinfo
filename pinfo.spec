@@ -8,6 +8,7 @@ Url:		https://github.com/baszoetekouw/pinfo
 Source0:	https://github.com/baszoetekouw/pinfo/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 Patch0:		pinfo-0.6.10-lzma-xz-lzip-zstd.patch
 Patch1:		pinfo-0.6.10-clang.patch
+Patch2:		pinfo-0.6.13-werror.patch
 BuildRequires:	automake
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
