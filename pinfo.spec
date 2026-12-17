@@ -1,15 +1,13 @@
 Summary:	Przemek's Info Viewer - a (much) better info
 Name:		pinfo
-Version:	0.6.10
-Release:	14
+Version:	0.6.13
+Release:	1
 Group:		Development/Other
 License:	GPLv2
 Url:		https://github.com/baszoetekouw/pinfo
-Source0:	http://alioth.debian.org/download.php/1498/%{name}-%{version}.tar.bz2
+Source0:	https://github.com/baszoetekouw/pinfo/archive/refs/tags/v%{version}.tar.gz#/%{name}-%{version}.tar.gz
 Patch0:		pinfo-0.6.10-lzma-xz-lzip-zstd.patch
-Patch1:		pinfo-0.6.9-as-needed.patch
-Patch2:		pinfo-0.6.10-clang.patch
-Patch3:		pinfo-0.6.10-Lusrlib-is-evil.patch
+Patch1:		pinfo-0.6.10-clang.patch
 BuildRequires:	automake
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
@@ -41,7 +39,7 @@ pages as man pages. Regexp searching included.
 ln -s pinfo %{buildroot}%{_bindir}/pman
 
 %files -f %{name}.lang
-%doc AUTHORS ChangeLog README TECHSTUFF
+%doc AUTHORS NEWS README.md TECHSTUFF
 %config(noreplace) %{_sysconfdir}/pinforc
 %{_bindir}/*
 %{_mandir}/*/*
